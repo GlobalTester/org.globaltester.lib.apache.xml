@@ -15,3 +15,4 @@ Export-Package: org.apache.avalon.framework,
  org.apache.commons.io.output,
  org.apache.commons.logging
 Bundle-Vendor: secunet Security Networks AG
+Automatic-Module-Name: org.globaltester.lib.apache.xml
