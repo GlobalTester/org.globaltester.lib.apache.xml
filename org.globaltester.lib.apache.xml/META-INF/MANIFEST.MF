@@ -4,11 +4,13 @@ Bundle-Name: GT Xmlgraphics
 Bundle-SymbolicName: org.globaltester.lib.apache.xml
 Bundle-Version: 3.10.0.qualifier
 Bundle-RequiredExecutionEnvironment: JavaSE-17
-Bundle-ClassPath: lib/xalan.jar,
- lib/xercesImpl.jar
+Bundle-ClassPath: 
  .,
- lib/pdf-transcoder.jar
-Export-Package: org.apache.avalon.framework,
+ lib/xalan-2.7.3.jar,
+ lib/xercesImpl-2.12.2.jar,
+ lib/pdf-transcoder-1.0.jar
+Export-Package: 
+ org.apache.avalon.framework,
  org.apache.avalon.framework.configuration,
  org.apache.commons.io,
  org.apache.commons.io.output,

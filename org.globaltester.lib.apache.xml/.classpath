@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <classpath>
-	<classpathentry exported="true" kind="lib" path="lib/pdf-transcoder.jar"/>
-	<classpathentry exported="true" kind="lib" path="lib/xalan.jar"/>
-	<classpathentry exported="true" kind="lib" path="lib/xercesImpl.jar"/>
+	<classpathentry exported="true" kind="lib" path="lib/pdf-transcoder-1.0.jar"/>
+	<classpathentry exported="true" kind="lib" path="lib/xalan-2.7.3.jar"/>
+	<classpathentry exported="true" kind="lib" path="lib/xercesImpl-2.12.2.jar"/>
 	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/">
 		<attributes>
 			<attribute name="module" value="true"/>
